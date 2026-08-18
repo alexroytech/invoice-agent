@@ -1,0 +1,8 @@
+credentials.json
+token.json
+.env
+config.json
+invoices/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
